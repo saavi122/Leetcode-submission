@@ -6,8 +6,10 @@ class Solution {
             int cnt = 0;
             int num = i;
             while(num > 0){
-                if(num%2 == 1) cnt++;
-                num = num/2;
+                num = num & (num-1);
+                cnt++;
+                // if(num%2 == 1) cnt++;
+                // num = num/2;
             }
             arr[i] = cnt;
         }
